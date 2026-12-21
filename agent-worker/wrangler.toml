@@ -1,0 +1,8 @@
+name = "instarizz-agent"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# L'adresse exacte de ton site, sans / à la fin (ex. https://instarizz.web.app)
+ALLOWED_ORIGIN = "https://TON-SITE.com"
+GEMINI_MODEL = "gemini-2.0-flash"
